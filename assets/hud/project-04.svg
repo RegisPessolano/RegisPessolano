@@ -1,24 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 196" width="100%"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080412"/><stop offset="1" stop-color="#16082d"/></linearGradient><linearGradient id="line" x2="1"><stop stop-color="#a855f7"/><stop offset=".55" stop-color="#d946ef"/><stop offset="1" stop-color="#22d3ee"/></linearGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#39205d" stroke-width=".6"/></pattern><style>text{font-family:monospace;fill:#e9ddff}.muted{fill:#a58ad8;font-size:10px;letter-spacing:1px}.sub{fill:#a58ad8;font-size:8.5px;letter-spacing:0}.cyan{fill:#22d3ee}.pink{fill:#f472b6}.head{font-size:11.5px;font-weight:bold;letter-spacing:1.2px;fill:#c084fc}.title{font-size:22px;font-weight:bold;fill:#f5f3ff}.body{font-size:14px;fill:#ddd6fe}.tag{font-size:10.5px;font-weight:bold;fill:#e9d5ff}</style></defs><rect width="760" height="196" rx="8" fill="url(#bg)"/><rect width="760" height="196" rx="8" fill="url(#grid)"/><path d="M18 6H742L754 18V178L742 190H18L6 178V18Z" fill="none" stroke="url(#line)" stroke-width="1.5"/><path d="M12 38H748" stroke="url(#line)"/><circle cx="26" cy="22" r="3" fill="#d946ef"/><circle cx="38" cy="22" r="3" fill="#a855f7"/><circle cx="50" cy="22" r="3" fill="#22d3ee"/><text x="64" y="26" class="head">PROJECT 004 // SUPORTE &amp; RCA</text><text x="734" y="26" class="cyan" text-anchor="end" font-size="10">RÉGIS PESSOLANO</text>
-<text x="32" y="70" class="title" font-size="22">Technical Casebook</text>
-<text x="32" y="94" class="pink" font-size="14">Estudos de caso de infraestrutura, redes, VPN e sistemas</text>
-<text x="32" y="116" class="body">Registra sintomas, evidências sanitizadas,</text>
-<text x="32" y="134" class="body">investigação, correção e aprendizados.</text>
-<text x="32" y="166" class="muted">RCA  •  NETWORKING  •  DOCUMENTAÇÃO</text>
-<rect x="502" y="52" width="232" height="100" rx="4" fill="#130a27" stroke="#6d28d9"/>
-<text x="518" y="70" class="muted" font-size="9">SCHEMATIC // CASEBOOK</text>
-<g transform="translate(518 84)">
-<path d="M0 8H38L48 0H88M0 28H27L38 38H88M104 8H142L152 18H190M104 38H144" stroke="#7e22ce" fill="none"/>
-<rect x="0" y="0" width="34" height="18" rx="2" fill="#201039" stroke="#d946ef"/>
-<rect x="49" y="-8" width="39" height="18" rx="2" fill="#102039" stroke="#22d3ee"/>
-<rect x="38" y="29" width="50" height="18" rx="2" fill="#201039" stroke="#a855f7"/>
-<rect x="104" y="0" width="38" height="18" rx="2" fill="#102039" stroke="#22d3ee"/>
-<rect x="151" y="10" width="39" height="18" rx="2" fill="#201039" stroke="#d946ef"/>
-<text x="17" y="12" font-size="8" text-anchor="middle">IN</text>
-<text x="68" y="4" font-size="8" text-anchor="middle">OPS</text>
-<text x="63" y="41" font-size="8" text-anchor="middle">LOG</text>
-<text x="123" y="12" font-size="8" text-anchor="middle">RUN</text>
-<text x="170" y="22" font-size="8" text-anchor="middle">OK</text>
-</g>
-<text x="514" y="143" class="cyan" font-size="9">EVIDENCE → RCA → FIX</text>
-<text x="26" y="184" class="muted">SYS.ID // RP-PRJ-004</text>
-<text x="734" y="184" class="muted" text-anchor="end">SOURCE &amp; NOTES IN REPOSITORY</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 224" width="100%" role="img" aria-label="Technical Casebook — estudos de caso de troubleshooting, redes, VPN e análise de causa raiz (RCA).">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090514"/>
+      <stop offset="100%" stop-color="#130926"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="52%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#3b1f66" stroke-opacity="0.3" stroke-width="0.7"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .head { font-size: 10.5px; font-weight: 700; letter-spacing: 1.2px; fill: #c084fc; }
+      .muted { font-size: 9.5px; letter-spacing: 0.9px; fill: #9d86c9; }
+      .cyan { fill: #22d3ee; }
+      .title { font-size: 18px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-size: 12.5px; font-weight: 600; fill: #f472b6; }
+      .body { font-size: 12.5px; fill: #ddd6fe; }
+      .step { font-size: 9px; font-weight: 700; fill: #ede9fe; }
+    </style>
+  </defs>
+
+  <rect width="412" height="224" rx="10" fill="url(#bg)"/>
+  <rect width="412" height="224" rx="10" fill="url(#grid)"/>
+
+  <!-- HUD Frame -->
+  <path d="M16 6 H396 L406 16 V208 L396 218 H16 L6 208 V16 Z" fill="none" stroke="url(#line)" stroke-width="1.4"/>
+  <path d="M14 38 H398" stroke="url(#line)" stroke-opacity="0.75" stroke-width="1"/>
+
+  <!-- Header -->
+  <circle cx="22" cy="22" r="2.8" fill="#d946ef"/>
+  <circle cx="32" cy="22" r="2.8" fill="#a855f7"/>
+  <circle cx="42" cy="22" r="2.8" fill="#22d3ee"/>
+  <text x="54" y="26" class="mono head">PRJ 04 // REDES &amp; RCA</text>
+  <text x="390" y="26" class="mono cyan" text-anchor="end" font-size="9.5" letter-spacing="0.8">DOCS · RCA</text>
+
+  <!-- Content -->
+  <text x="22" y="68" class="sans title">Technical Casebook</text>
+  <text x="22" y="89" class="sans sub">Estudos de caso em infraestrutura, redes e VPN</text>
+  <text x="22" y="113" class="sans body">Registra sintomas, evidências sanitizadas,</text>
+  <text x="22" y="131" class="sans body">hipóteses separadas dos fatos, correção e RCA.</text>
+
+  <!-- Mini Flow Diagram -->
+  <rect x="22" y="148" width="368" height="36" rx="5" fill="#120926" stroke="#4c2380" stroke-width="1"/>
+  <rect x="32" y="156" width="96" height="20" rx="3" fill="#1f0d3d" stroke="#d946ef"/>
+  <text x="80" y="169" class="mono step" text-anchor="middle">EVIDÊNCIA</text>
+  <path d="M132 166 H150 M146 162 L151 166 L146 170" fill="none" stroke="#a855f7" stroke-width="1.2"/>
+  <rect x="154" y="156" width="102" height="20" rx="3" fill="#1c0e36" stroke="#a855f7"/>
+  <text x="205" y="169" class="mono step" text-anchor="middle">HIPÓTESE</text>
+  <path d="M260 166 H278 M274 162 L279 166 L274 170" fill="none" stroke="#22d3ee" stroke-width="1.2"/>
+  <rect x="282" y="156" width="98" height="20" rx="3" fill="#0e1e36" stroke="#22d3ee"/>
+  <text x="331" y="169" class="mono step" text-anchor="middle">CAUSA RAIZ</text>
+
+  <!-- Footer -->
+  <text x="22" y="207" class="mono muted">SYS.ID // RP-PRJ-04</text>
+  <text x="390" y="207" class="mono cyan" text-anchor="end" font-size="9.5" letter-spacing="0.6">VER REPOSITÓRIO →</text>
+</svg>

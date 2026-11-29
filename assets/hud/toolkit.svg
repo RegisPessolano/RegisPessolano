@@ -1,51 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 236" width="100%"><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080412"/><stop offset="1" stop-color="#16082d"/></linearGradient><linearGradient id="line" x2="1"><stop stop-color="#a855f7"/><stop offset=".55" stop-color="#d946ef"/><stop offset="1" stop-color="#22d3ee"/></linearGradient><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#39205d" stroke-width=".6"/></pattern><style>text{font-family:monospace;fill:#e9ddff}.muted{fill:#a58ad8;font-size:10px;letter-spacing:1px}.sub{fill:#a58ad8;font-size:8.5px;letter-spacing:0}.cyan{fill:#22d3ee}.pink{fill:#f472b6}.head{font-size:11.5px;font-weight:bold;letter-spacing:1.2px;fill:#c084fc}.title{font-size:22px;font-weight:bold;fill:#f5f3ff}.body{font-size:14px;fill:#ddd6fe}.tag{font-size:10.5px;font-weight:bold;fill:#e9d5ff}</style></defs><rect width="760" height="236" rx="8" fill="url(#bg)"/><rect width="760" height="236" rx="8" fill="url(#grid)"/><path d="M18 6H742L754 18V218L742 230H18L6 218V18Z" fill="none" stroke="url(#line)" stroke-width="1.5"/><path d="M12 38H748" stroke="url(#line)"/><circle cx="26" cy="22" r="3" fill="#d946ef"/><circle cx="38" cy="22" r="3" fill="#a855f7"/><circle cx="50" cy="22" r="3" fill="#22d3ee"/><text x="64" y="26" class="head">TOOLKIT // FERRAMENTAS &amp; SISTEMAS</text><text x="734" y="26" class="cyan" text-anchor="end" font-size="10">8 MÓDULOS</text>
-<g>
-<rect x="26" y="52" width="168" height="70" rx="4" fill="#130a27" stroke="#22d3ee"/>
-<rect x="36" y="67" width="40" height="40" rx="3" fill="#1e0b40" stroke="#22d3ee"/>
-<text x="56" y="91" text-anchor="middle" font-size="11" class="cyan">PS&gt;</text>
-<text x="88" y="81" font-size="11" font-weight="bold">PowerShell</text>
-<text x="88" y="100" font-size="8.5" class="sub">Automação / guardas</text>
-</g><g>
-<rect x="206" y="52" width="168" height="70" rx="4" fill="#130a27" stroke="#d946ef"/>
-<rect x="216" y="67" width="40" height="40" rx="3" fill="#1e0b40" stroke="#d946ef"/>
-<text x="236" y="91" text-anchor="middle" font-size="11" class="cyan">$_</text>
-<text x="268" y="81" font-size="11" font-weight="bold">Bash / Shell</text>
-<text x="268" y="100" font-size="8.5" class="sub">Scripts / tuning</text>
-</g><g>
-<rect x="386" y="52" width="168" height="70" rx="4" fill="#130a27" stroke="#a855f7"/>
-<rect x="396" y="67" width="40" height="40" rx="3" fill="#1e0b40" stroke="#a855f7"/>
-<text x="416" y="91" text-anchor="middle" font-size="11" class="cyan">LNX</text>
-<text x="448" y="81" font-size="11" font-weight="bold">Linux Server</text>
-<text x="448" y="100" font-size="8.5" class="sub">Debian / Ubuntu</text>
-</g><g>
-<rect x="566" y="52" width="168" height="70" rx="4" fill="#130a27" stroke="#22d3ee"/>
-<rect x="576" y="67" width="40" height="40" rx="3" fill="#1e0b40" stroke="#22d3ee"/>
-<text x="596" y="91" text-anchor="middle" font-size="11" class="cyan">WIN</text>
-<text x="628" y="81" font-size="11" font-weight="bold">Windows Server</text>
-<text x="628" y="100" font-size="8.5" class="sub">AD / GPO / suporte</text>
-</g><g>
-<rect x="26" y="134" width="168" height="70" rx="4" fill="#130a27" stroke="#d946ef"/>
-<rect x="36" y="149" width="40" height="40" rx="3" fill="#1e0b40" stroke="#d946ef"/>
-<text x="56" y="173" text-anchor="middle" font-size="11" class="cyan">NET</text>
-<text x="88" y="163" font-size="11" font-weight="bold">Redes / TCP-IP</text>
-<text x="88" y="182" font-size="8.5" class="sub">DNS / DHCP / rede</text>
-</g><g>
-<rect x="206" y="134" width="168" height="70" rx="4" fill="#130a27" stroke="#a855f7"/>
-<rect x="216" y="149" width="40" height="40" rx="3" fill="#1e0b40" stroke="#a855f7"/>
-<text x="236" y="173" text-anchor="middle" font-size="11" class="cyan">N2+</text>
-<text x="268" y="163" font-size="11" font-weight="bold">Suporte N2/N3</text>
-<text x="268" y="182" font-size="8.5" class="sub">Diagnóstico / RCA</text>
-</g><g>
-<rect x="386" y="134" width="168" height="70" rx="4" fill="#130a27" stroke="#22d3ee"/>
-<rect x="396" y="149" width="40" height="40" rx="3" fill="#1e0b40" stroke="#22d3ee"/>
-<text x="416" y="173" text-anchor="middle" font-size="11" class="cyan">DRV</text>
-<text x="448" y="163" font-size="11" font-weight="bold">Drivers / HW</text>
-<text x="448" y="182" font-size="8.5" class="sub">Drivers / tuning</text>
-</g><g>
-<rect x="566" y="134" width="168" height="70" rx="4" fill="#130a27" stroke="#d946ef"/>
-<rect x="576" y="149" width="40" height="40" rx="3" fill="#1e0b40" stroke="#d946ef"/>
-<text x="596" y="173" text-anchor="middle" font-size="11" class="cyan">GIT</text>
-<text x="628" y="163" font-size="11" font-weight="bold">Git / GitHub</text>
-<text x="628" y="182" font-size="8.5" class="sub">Projetos / docs</text>
-</g>
-<text x="26" y="222" class="muted">CAPACIDADES REPRESENTADAS PELOS PROJETOS PÚBLICOS DO PERFIL</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 256" width="100%" role="img" aria-label="Toolkit técnico: PowerShell, Bash/Shell, Linux, Windows, Redes e VPN, Suporte N2/N3, JavaScript e Git/GitHub.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090514"/>
+      <stop offset="55%" stop-color="#120824"/>
+      <stop offset="100%" stop-color="#0b071a"/>
+    </linearGradient>
+    <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="52%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#3b1f66" stroke-opacity="0.32" stroke-width="0.7"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .head { font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #c084fc; }
+      .muted { font-size: 9.5px; letter-spacing: 1px; fill: #9d86c9; }
+      .cyan { fill: #22d3ee; }
+      .mod-title { font-size: 13.5px; font-weight: 700; fill: #f5f3ff; }
+      .mod-sub { font-size: 11px; fill: #b49ee0; }
+      .badge-txt { font-size: 11px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect width="840" height="256" rx="10" fill="url(#bg)"/>
+  <rect width="840" height="256" rx="10" fill="url(#grid)"/>
+  <rect width="840" height="256" rx="10" fill="url(#glowC)"/>
+
+  <!-- HUD Frame -->
+  <path d="M18 6 H822 L834 18 V238 L822 250 H18 L6 238 V18 Z" fill="none" stroke="url(#line)" stroke-width="1.4"/>
+  <path d="M14 40 H826" stroke="url(#line)" stroke-opacity="0.75" stroke-width="1"/>
+
+  <!-- Header -->
+  <circle cx="26" cy="23" r="3.2" fill="#d946ef"/>
+  <circle cx="38" cy="23" r="3.2" fill="#a855f7"/>
+  <circle cx="50" cy="23" r="3.2" fill="#22d3ee"/>
+  <text x="66" y="27" class="mono head">TOOLKIT // FERRAMENTAS &amp; SISTEMAS</text>
+  <text x="816" y="27" class="mono cyan" text-anchor="end" font-size="10" letter-spacing="0.8">8 MÓDULOS</text>
+
+  <!-- Row 1: y=54, h=74; 4 cols x 189px, gap 12px (24, 225, 426, 627 -> ends 816) -->
+  <g>
+    <rect x="24" y="54" width="189" height="74" rx="6" fill="#120926" stroke="#22d3ee" stroke-opacity="0.75"/>
+    <rect x="36" y="72" width="38" height="38" rx="5" fill="#0e1e36" stroke="#22d3ee" stroke-width="1.1"/>
+    <text x="55" y="95" class="mono badge-txt" text-anchor="middle" fill="#22d3ee">PS&gt;</text>
+    <text x="84" y="87" class="sans mod-title">PowerShell</text>
+    <text x="84" y="105" class="sans mod-sub">Automação · Drivers</text>
+  </g>
+  <g>
+    <rect x="225" y="54" width="189" height="74" rx="6" fill="#120926" stroke="#d946ef" stroke-opacity="0.75"/>
+    <rect x="237" y="72" width="38" height="38" rx="5" fill="#240d3b" stroke="#d946ef" stroke-width="1.1"/>
+    <text x="256" y="95" class="mono badge-txt" text-anchor="middle" fill="#f472b6">$_</text>
+    <text x="285" y="87" class="sans mod-title">Bash / Shell</text>
+    <text x="285" y="105" class="sans mod-sub">Scripts · Tuning</text>
+  </g>
+  <g>
+    <rect x="426" y="54" width="189" height="74" rx="6" fill="#120926" stroke="#a855f7" stroke-opacity="0.75"/>
+    <rect x="438" y="72" width="38" height="38" rx="5" fill="#1c0d3b" stroke="#a855f7" stroke-width="1.1"/>
+    <text x="457" y="95" class="mono badge-txt" text-anchor="middle" fill="#c084fc">LNX</text>
+    <text x="486" y="87" class="sans mod-title">Linux</text>
+    <text x="486" y="105" class="sans mod-sub">Debian · Ubuntu</text>
+  </g>
+  <g>
+    <rect x="627" y="54" width="189" height="74" rx="6" fill="#120926" stroke="#22d3ee" stroke-opacity="0.75"/>
+    <rect x="639" y="72" width="38" height="38" rx="5" fill="#0e1e36" stroke="#22d3ee" stroke-width="1.1"/>
+    <text x="658" y="95" class="mono badge-txt" text-anchor="middle" fill="#22d3ee">WIN</text>
+    <text x="687" y="87" class="sans mod-title">Windows</text>
+    <text x="687" y="105" class="sans mod-sub">Server · AD · GPO</text>
+  </g>
+
+  <!-- Row 2: y=140, h=74 -->
+  <g>
+    <rect x="24" y="140" width="189" height="74" rx="6" fill="#120926" stroke="#d946ef" stroke-opacity="0.75"/>
+    <rect x="36" y="158" width="38" height="38" rx="5" fill="#240d3b" stroke="#d946ef" stroke-width="1.1"/>
+    <text x="55" y="181" class="mono badge-txt" text-anchor="middle" fill="#f472b6">NET</text>
+    <text x="84" y="173" class="sans mod-title">Redes &amp; VPN</text>
+    <text x="84" y="191" class="sans mod-sub">TCP/IP · DNS · DHCP</text>
+  </g>
+  <g>
+    <rect x="225" y="140" width="189" height="74" rx="6" fill="#120926" stroke="#a855f7" stroke-opacity="0.75"/>
+    <rect x="237" y="158" width="38" height="38" rx="5" fill="#1c0d3b" stroke="#a855f7" stroke-width="1.1"/>
+    <text x="256" y="181" class="mono badge-txt" text-anchor="middle" fill="#c084fc">N2+</text>
+    <text x="285" y="173" class="sans mod-title">Suporte N2/N3</text>
+    <text x="285" y="191" class="sans mod-sub">Diagnóstico · RCA</text>
+  </g>
+  <g>
+    <rect x="426" y="140" width="189" height="74" rx="6" fill="#120926" stroke="#22d3ee" stroke-opacity="0.75"/>
+    <rect x="438" y="158" width="38" height="38" rx="5" fill="#0e1e36" stroke="#22d3ee" stroke-width="1.1"/>
+    <text x="457" y="181" class="mono badge-txt" text-anchor="middle" fill="#22d3ee">JS</text>
+    <text x="486" y="173" class="sans mod-title">JavaScript</text>
+    <text x="486" y="191" class="sans mod-sub">DevTools · Browser</text>
+  </g>
+  <g>
+    <rect x="627" y="140" width="189" height="74" rx="6" fill="#120926" stroke="#d946ef" stroke-opacity="0.75"/>
+    <rect x="639" y="158" width="38" height="38" rx="5" fill="#240d3b" stroke="#d946ef" stroke-width="1.1"/>
+    <text x="658" y="181" class="mono badge-txt" text-anchor="middle" fill="#f472b6">GIT</text>
+    <text x="687" y="173" class="sans mod-title">Git &amp; Docs</text>
+    <text x="687" y="191" class="sans mod-sub">GitHub · Casebooks</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="24" y="238" class="mono muted">SYS.ID // RP-01</text>
+  <text x="816" y="238" class="mono muted" text-anchor="end">STACK ALINHADA AOS REPOSITÓRIOS PÚBLICOS</text>
+</svg>

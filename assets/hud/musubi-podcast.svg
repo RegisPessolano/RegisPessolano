@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 192" width="100%" role="img" aria-label="Musubi Podcast — podcast focado em tecnologia, infraestrutura e cultura nerd. Clique para ouvir no Spotify.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090514"/>
+      <stop offset="55%" stop-color="#130827"/>
+      <stop offset="100%" stop-color="#0b071a"/>
+    </linearGradient>
+    <radialGradient id="glowM" cx="0.82" cy="0.52" r="0.45">
+      <stop offset="0%" stop-color="#d946ef" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#d946ef" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="52%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="55%" stop-color="#d946ef"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#3b1f66" stroke-opacity="0.32" stroke-width="0.7"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+      .head { font-size: 11px; font-weight: 700; letter-spacing: 1.4px; fill: #c084fc; }
+      .muted { font-size: 9.5px; letter-spacing: 1px; fill: #9d86c9; }
+      .cyan { fill: #22d3ee; }
+      .title { font-size: 22px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-size: 13.5px; font-weight: 600; fill: #f472b6; }
+      .body { font-size: 13px; fill: #ddd6fe; }
+      .cta { font-size: 10.5px; font-weight: 700; letter-spacing: 0.9px; fill: #f8fafc; }
+    </style>
+  </defs>
+
+  <rect width="840" height="192" rx="10" fill="url(#bg)"/>
+  <rect width="840" height="192" rx="10" fill="url(#grid)"/>
+  <rect width="840" height="192" rx="10" fill="url(#glowM)"/>
+
+  <!-- HUD Frame -->
+  <path d="M18 6 H822 L834 18 V174 L822 186 H18 L6 174 V18 Z" fill="none" stroke="url(#line)" stroke-width="1.4"/>
+  <path d="M14 40 H826" stroke="url(#line)" stroke-opacity="0.75" stroke-width="1"/>
+
+  <!-- Header -->
+  <circle cx="26" cy="23" r="3.2" fill="#d946ef"/>
+  <circle cx="38" cy="23" r="3.2" fill="#a855f7"/>
+  <circle cx="50" cy="23" r="3.2" fill="#22d3ee"/>
+  <text x="66" y="27" class="mono head">BROADCAST // MUSUBI PODCAST</text>
+  <text x="816" y="27" class="mono cyan" text-anchor="end" font-size="10" letter-spacing="0.8">TECH · INFRA · CULTURA NERD</text>
+
+  <!-- Left Content -->
+  <text x="28" y="74" class="sans title">Musubi Podcast</text>
+  <text x="28" y="97" class="sans sub">Pauta, roteiro, organização dos temas e publicação</text>
+  <text x="28" y="120" class="sans body">Conversas com profissionais de tecnologia e debates sobre cultura nerd.</text>
+
+  <!-- Clear CTA Button -->
+  <rect x="28" y="133" width="184" height="26" rx="5" fill="#240e42" stroke="#d946ef" stroke-width="1.2"/>
+  <polygon points="44,141 44,151 53,146" fill="#22d3ee"/>
+  <text x="62" y="150" class="mono cta">OUVIR NO SPOTIFY</text>
+  <text x="226" y="150" class="mono muted">open.spotify.com</text>
+
+  <!-- Right Audio Signal Visualizer (x: 546..816, w: 270) -->
+  <rect x="546" y="54" width="270" height="105" rx="6" fill="#120926" fill-opacity="0.92" stroke="#5b2896" stroke-width="1"/>
+  <circle cx="562" cy="70" r="3.2" fill="#d946ef"/>
+  <text x="572" y="73" class="mono muted">SIGNAL // ON AIR</text>
+  <text x="802" y="73" class="mono cyan" text-anchor="end" font-size="9">SPOTIFY</text>
+
+  <!-- Neon Equalizer Bars (baseline centered at y=109) -->
+  <g fill="url(#wave)">
+    <rect x="564" y="102" width="7" height="14" rx="3" opacity="0.7"/>
+    <rect x="578" y="95" width="7" height="28" rx="3" opacity="0.82"/>
+    <rect x="592" y="88" width="7" height="42" rx="3" opacity="0.9"/>
+    <rect x="606" y="97" width="7" height="24" rx="3" opacity="0.85"/>
+    <rect x="620" y="84" width="7" height="50" rx="3"/>
+    <rect x="634" y="91" width="7" height="36" rx="3" opacity="0.92"/>
+    <rect x="648" y="99" width="7" height="20" rx="3" opacity="0.8"/>
+    <rect x="662" y="82" width="7" height="54" rx="3"/>
+    <rect x="676" y="89" width="7" height="40" rx="3" opacity="0.95"/>
+    <rect x="690" y="80" width="7" height="58" rx="3"/>
+    <rect x="704" y="90" width="7" height="38" rx="3" opacity="0.92"/>
+    <rect x="718" y="98" width="7" height="22" rx="3" opacity="0.85"/>
+    <rect x="732" y="86" width="7" height="46" rx="3"/>
+    <rect x="746" y="94" width="7" height="30" rx="3" opacity="0.88"/>
+    <rect x="760" y="99" width="7" height="20" rx="3" opacity="0.8"/>
+    <rect x="774" y="93" width="7" height="32" rx="3" opacity="0.85"/>
+    <rect x="788" y="102" width="7" height="14" rx="3" opacity="0.7"/>
+  </g>
+
+  <text x="681" y="150" class="mono cyan" text-anchor="middle" font-size="9.5">EPISÓDIOS · AUDIO STREAM</text>
+
+  <!-- Footer -->
+  <text x="24" y="177" class="mono muted">SYS.ID // RP-COMMS</text>
+  <text x="816" y="177" class="mono muted" text-anchor="end">REDES ABAIXO // END OF TRANSMISSION</text>
+</svg>
