@@ -36,7 +36,7 @@
   <circle cx="22" cy="22" r="2.8" fill="#d946ef"/>
   <circle cx="32" cy="22" r="2.8" fill="#a855f7"/>
   <circle cx="42" cy="22" r="2.8" fill="#22d3ee"/>
-  <text x="54" y="26" class="mono head">PRJ 04 // REDES &amp; RCA</text>
+  <text x="54" y="26" class="mono head">PRJ 01 // REDES &amp; RCA</text>
   <text x="390" y="26" class="mono cyan" text-anchor="end" font-size="9.5" letter-spacing="0.8">DOCS · RCA</text>
 
   <!-- Content -->
@@ -57,6 +57,6 @@
   <text x="331" y="169" class="mono step" text-anchor="middle">CAUSA RAIZ</text>
 
   <!-- Footer -->
-  <text x="22" y="207" class="mono muted">SYS.ID // RP-PRJ-04</text>
+  <text x="22" y="207" class="mono muted">SYS.ID // RP-PRJ-01</text>
   <text x="390" y="207" class="mono cyan" text-anchor="end" font-size="9.5" letter-spacing="0.6">VER REPOSITÓRIO →</text>
 </svg>
